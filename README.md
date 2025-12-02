@@ -1,4 +1,4 @@
-OTP Assignment 2 — Web Privacy Crawler
+Web Privacy Crawler
 
 This README explains how to install, configure, and run the crawler for the Online Tracking & Privacy (IMC074) assignment.
 
